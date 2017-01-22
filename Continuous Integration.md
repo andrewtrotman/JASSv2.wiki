@@ -34,17 +34,15 @@ Normal builds occur on the `master` branch. They are specified in the build matr
 * Linux build for code coverage
 * Linux build which runs unit tests under valgrind
 
-Each build spawns its own VM and runs the `before_install`, `install`, `before_script`, `script`, and `after_success` sequences.
+Each build spawns its own VM and runs the `before_install`, `install`, `script`, and `after_success` sequences.
 
 The `before_install` is only used by Coverity Builds.
 
 `install` on Linux calls out to a script which installs GNU G++5 and valgrind. This script also creates symlinks so that Coverity and CMake can find the updated compilers. On OSX `install` isn't executed.
 
-`before_script` is executed only on the code coverage VM. In which case it injects all CmakeLists.txt files with updated compiler flags. The new compiler flags cause gcov output.
+`script` performs the build and executes the unit tests. There are two variants, one which executes under valgrind, and the other which executes normally. The code coverage VM also used the normal script but is modified by environmental variables.
 
-`script` performs the build and executes the unit tests. There are two variants, one which executes under valgrind, and the other which executes normally.
-
-`after_success` is again executed only on the code coverage VM. It uploads the gcov results to CodeCov for analyses.
+`after_success` is executed only on the code coverage VM. It uploads the gcov results to CodeCov for analyses.
 
 #### Coverity Builds
 

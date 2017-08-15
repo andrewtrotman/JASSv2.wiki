@@ -21,5 +21,3 @@ Open a VS2015 x64 Native Tools CMD, then perform these steps:
 1. cd build
 2. cmake -G "NMake Makefiles" ..
 3. nmake
-
-## Indexing

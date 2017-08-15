@@ -35,3 +35,5 @@ segment - each compressed seperately.  These lists do *not* have the impact scor
 This means score-at-a-time processing is the only paradigm, even if term-at-a-time processing is done score-at-a-time for each term.  ATIRE could
 do either (but it was a compile time flag).
 
+![JASSv1 File Formt](JASSv1FileFormat.jpg "JASS version 1 File FormaT")
+

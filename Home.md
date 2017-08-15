@@ -1,43 +1,25 @@
-# Welcome
+# JASS version 2
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+JASS is an experimental search engine written in C/C++ 14.  Its fast, effective, well documented, and still in development.
 
-## Wiki features
+## Building JASSv2 (Linux/OSX)
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+The build requires the dependencies: CMake, doxygen
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+Then perform these steps:
 
-Go ahead and try:
+1. cd build
+2. cmake ..
+3. make
 
-```
-$ git clone
-https://github.com/andrewtrotman/JASSv2.wiki.git
-```
+## Building JASSv2 (Windows)
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+The build requires the dependencies: CMake, doxygen, Visual Studio 2015
 
-## Syntax highlighting
+Open a VS2015 x64 Native Tools CMD, then perform these steps:
 
+1. cd build
+2. cmake -G "NMake Makefiles" ..
+3. nmake
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+## Indexing

@@ -6,7 +6,7 @@ and faster.  That never happened.  Instead it was used as the basis of other wor
 ATIRE and JASS, compatibility with the hack (known as JASS version 1) is maintained so that the indexer can be checked without writing
 the search engine itself (i.e. this JASS is being bootstrapped from JASS version 1)
 
-The paper compairing JASS vewrsion 1 to other search engines (including ATIRE) is here:
+The paper comparing JASS version 1 to other search engines (including ATIRE) is here:
 J. Lin, M. Crane, A. Trotman, J. Callan, I. Chattopadhyaya, J. Foley, G. Ingersoll, C. Macdonald, S. Vigna (2016),
 Toward Reproducible Baselines: The Open-Source IR Reproducibility Challenge, Proceedings of the European Conference on 
 Information Retrieval (ECIR 2016), pp. 408-420.

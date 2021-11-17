@@ -1,3 +1,5 @@
+# PyJASS
+
 JASS uses [SWIG](http://www.swig.org) to generate bindings for languages other than C++.  This has been tested for Python as Python was the first language that a request came in for.
 
 The build should create ```pyjass.py``` and ```_pyjass.so```.  Both of these files are needed for the Python interface.  Put both of these files in the appropriate place (which might be the "current" directory).  You can then start Python and import pyjass thus:

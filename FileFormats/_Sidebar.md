@@ -1,1 +1,1 @@
-* [JASS veraion 1](JASSv1)
+* [JASS version 1](JASSv1)

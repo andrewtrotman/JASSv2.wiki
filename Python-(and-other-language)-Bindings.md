@@ -3,7 +3,7 @@ JASS uses [SWIG](http://www.swig.org) to generate bindings for languages other t
 The build should create ```pyjass.py``` and ```_pyjass.so```.  Both of these files are needed for the Python interface.  Put both of these files in the appropriate place (which might be the "current" directory).  You can then start Python and import pyjass thus:
 
 ```
-Python3
+python3
 import pyjass
 ```
 
@@ -83,6 +83,7 @@ print("Compressed using:", index.get_encoding_scheme_name())
 print("D-ness:", index.get_encoding_scheme_d())
 print("Documents:", index.get_document_count())
 print("")
+
 results = index.search("one")
 print("ID:", results.query_id)
 print("query:", results.query)

@@ -8,6 +8,9 @@ and optionally:
 
 `doxygen` (from http://www.stack.nl/~dimitri/doxygen/download.html)
 
+and optionally:
+`SWIG` (from http://www.swig.org)
+
 Building JASS on Linux
 ----------------------
 Clone this archive:

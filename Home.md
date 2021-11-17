@@ -1,6 +1,6 @@
 # JASS version 2
 
-JASS is an experimental search engine written in C/C++ 14.  Its fast, effective, well documented, and still in development.
+JASS is an experimental search engine written in C/C++ 17.  Its fast, effective, well documented, and still in development.
 
 ## Building JASSv2 (Linux/OSX)
 
